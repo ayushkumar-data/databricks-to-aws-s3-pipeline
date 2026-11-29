@@ -61,7 +61,6 @@ Stored the transformed data as a Gold Delta table.
 **4. AWS S3 – Data Export**
 
 Connected Databricks to an AWS S3 bucket.
-Read the Gold table from Databricks.
 Exported the final dataset in Parquet format.
 Verified the exported files in the S3 bucket.
 
@@ -95,7 +94,7 @@ Exporting data in Parquet format.
 
 **Future Improvements**
 
-Read the exported Parquet data back into Databricks.
+Reading the exported Parquet data back into Databricks.
 Add more data quality checks.
 Improve error handling and logging.
 
