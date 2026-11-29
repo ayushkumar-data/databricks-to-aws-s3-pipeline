@@ -8,17 +8,11 @@ I followed the Bronze, Silver, and Gold architecture using Databricks and PySpar
 Technologies Used
 
 Databricks
-
 Python
-
 PySpark
-
 Delta Lake
-
 Databricks Workflows
-
 AWS S3
-
 Parquet
 
 Project Architecture
