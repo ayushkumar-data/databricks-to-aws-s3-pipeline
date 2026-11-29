@@ -10,7 +10,7 @@ gold_df = (gold
 
 
 
-# COMMAND ----------
+# just writing the dataframe to table
 
 (gold_df.write.format("delta").mode("overwrite")
     .saveAsTable("workspace.upi_project.gold_upi"))
