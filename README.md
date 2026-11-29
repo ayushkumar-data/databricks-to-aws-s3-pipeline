@@ -77,6 +77,11 @@ Configured a Databricks Workflow to execute all notebooks sequentially:
 <img width="1158" height="737" alt="image" src="https://github.com/user-attachments/assets/7f3c4fea-2f86-4f70-958e-ceeb1c37a79b" />
 
 
+**AWS Output:**
+
+<img width="1880" height="503" alt="image" src="https://github.com/user-attachments/assets/c05a3d7e-3f6a-4fae-9fc9-3521d16e34ed" />
+
+
 This allows the entire pipeline to run through a single workflow instead of manually executing each notebook.
 
 **What I Learned**
